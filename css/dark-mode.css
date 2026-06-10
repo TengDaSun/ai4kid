@@ -1,0 +1,368 @@
+body.dark-mode {
+    --bg: #0d131d;
+    --bg-soft: #121a28;
+    --panel: rgba(18, 26, 40, 0.78);
+    --panel-solid: #131c2b;
+    --panel-strong: #0a1018;
+    --stroke: rgba(255, 255, 255, 0.08);
+    --stroke-strong: rgba(255, 255, 255, 0.14);
+    --text: #eef3fb;
+    --muted: #a3afc4;
+    --accent: #7a9dc8;
+    --accent-strong: #a0bede;
+    --accent-soft: rgba(122, 157, 200, 0.16);
+    --shadow-sm: 0 12px 24px rgba(0, 0, 0, 0.22);
+    --shadow-md: 0 24px 48px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 36px 80px rgba(0, 0, 0, 0.42);
+    background: var(--bg);
+}
+
+body.dark-mode .gradient-text {
+    background: linear-gradient(135deg, #f5ede0 0%, #c8daf5 40%, #f0f5ff 68%, #4cc9f0 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+body.dark-mode .section-tag,
+body.dark-mode .signal-card,
+body.dark-mode .editorial-card,
+body.dark-mode .belief-point,
+body.dark-mode .module-card,
+body.dark-mode .journey-step,
+body.dark-mode .portfolio-card,
+body.dark-mode .scenario-card,
+body.dark-mode .contact-panel-form,
+body.dark-mode .intro-card {
+    background: rgba(19, 28, 43, 0.9);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+body.dark-mode .section-tag {
+    background: rgba(19, 28, 43, 0.82);
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: none;
+}
+
+body.dark-mode .navbar.scrolled .navbar-inner,
+body.dark-mode .main-nav.active .nav-links,
+body.dark-mode.res-page .navbar .navbar-inner {
+    background: rgba(12, 18, 27, 0.94);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+body.dark-mode .navbar.scrolled .logo-copy,
+body.dark-mode .navbar.scrolled .nav-links a,
+body.dark-mode .navbar.scrolled .icon-button,
+body.dark-mode .main-nav.active .nav-links a,
+body.dark-mode.res-page .navbar .logo-copy,
+body.dark-mode.res-page .navbar .nav-links a,
+body.dark-mode.res-page .navbar .icon-button {
+    color: var(--text);
+}
+
+body.dark-mode .navbar.scrolled .nav-links a:hover,
+body.dark-mode .navbar.scrolled .nav-links a.active,
+body.dark-mode .main-nav.active .nav-links a:hover,
+body.dark-mode .main-nav.active .nav-links a.active {
+    color: var(--accent-strong);
+    background: rgba(122, 157, 200, 0.1);
+}
+
+body.dark-mode .nav-links .nav-link-highlight {
+    background: rgba(76, 201, 240, 0.12);
+    border-color: rgba(76, 201, 240, 0.24);
+    color: #7dd8ef;
+}
+
+body.dark-mode .navbar.scrolled .nav-links .nav-link-highlight,
+body.dark-mode .main-nav.active .nav-links .nav-link-highlight {
+    background: rgba(76, 201, 240, 0.1);
+    border-color: rgba(76, 201, 240, 0.2);
+    color: var(--accent-strong);
+}
+
+body.dark-mode .btn-secondary,
+body.dark-mode .btn-nav,
+body.dark-mode .navbar.scrolled .icon-button,
+body.dark-mode .navbar.scrolled .mobile-menu-btn {
+    background: rgba(255, 250, 242, 0.06);
+    border-color: rgba(255, 255, 255, 0.1);
+    color: #fff8ed;
+}
+
+body.dark-mode .belief-icon,
+body.dark-mode .contact-icon {
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--accent-strong);
+}
+
+body.dark-mode .module-route {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .gallery-cta,
+body.dark-mode .platform-shell,
+body.dark-mode .contact-panel-dark {
+    background: rgba(19, 28, 43, 0.9);
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: var(--shadow-lg);
+}
+
+body.dark-mode .platform-highlight,
+body.dark-mode .board-card {
+    background: rgba(12, 18, 27, 0.6);
+    border-color: rgba(255, 255, 255, 0.06);
+}
+
+body.dark-mode .marquee-item {
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .marquee-item:hover {
+    box-shadow: 0 20px 56px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .marquee-item::before {
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.14);
+}
+
+body.dark-mode .footer {
+    background: var(--bg-soft);
+    border-color: rgba(255, 255, 255, 0.06);
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+    background: rgba(12, 18, 27, 0.82);
+    border-color: rgba(255, 255, 255, 0.08);
+    color: var(--text);
+}
+
+body.dark-mode .form-group input::placeholder,
+body.dark-mode .form-group textarea::placeholder {
+    color: rgba(238, 243, 251, 0.42);
+}
+
+body.dark-mode .modal-content {
+    background: #111928;
+}
+
+body.dark-mode .close-modal {
+    background: rgba(18, 26, 40, 0.94);
+    border-color: rgba(255, 255, 255, 0.08);
+    color: var(--text);
+}
+
+body.dark-mode .lightbox-close,
+body.dark-mode .lightbox-nav {
+    background: rgba(255, 250, 242, 0.08);
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+body.dark-mode .dark-mode-toggle i::before {
+    content: "\f185";
+}
+
+body.dark-mode .res-hero-card {
+    background:
+        linear-gradient(135deg, rgba(44, 64, 104, 0.18) 0%, rgba(76, 201, 240, 0.08) 100%);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+body.dark-mode .res-hero-card-steps {
+    border-top-color: rgba(255, 255, 255, 0.06);
+}
+
+body.dark-mode .res-step-num {
+    background: rgba(122, 157, 200, 0.16);
+}
+
+body.dark-mode .res-card {
+    background: rgba(19, 28, 43, 0.9);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+body.dark-mode .res-card-action,
+body.dark-mode .res-doc-link {
+    border-top-color: rgba(255, 255, 255, 0.06);
+}
+
+/* ── Dark mode: Hero section ── */
+
+body.dark-mode .hero {
+    background: linear-gradient(180deg, var(--hero-dark) 0%, var(--hero-deep) 52%, #182336 100%);
+    color: #fff8ed;
+}
+
+body.dark-mode .hero::before {
+    background: var(--hero-dark);
+}
+
+body.dark-mode .hero-mesh {
+    background:
+        radial-gradient(circle at 12% 16%, rgba(247, 110, 167, 0.18), transparent 28%),
+        radial-gradient(circle at 86% 20%, rgba(76, 201, 240, 0.18), transparent 24%),
+        radial-gradient(circle at 72% 76%, rgba(116, 227, 162, 0.15), transparent 22%),
+        radial-gradient(circle at 36% 62%, rgba(44, 64, 104, 0.14), transparent 26%);
+}
+
+body.dark-mode .hero-noise {
+    opacity: 0.16;
+}
+
+body.dark-mode .eyebrow {
+    color: rgba(255, 248, 237, 0.82);
+    border-color: rgba(255, 255, 255, 0.16);
+    background: rgba(255, 250, 242, 0.06);
+}
+
+body.dark-mode .hero-line-soft {
+    color: rgba(255, 248, 237, 0.55);
+}
+
+body.dark-mode .hero-line-strong {
+    color: #fff8ed;
+}
+
+body.dark-mode .hero-lead {
+    color: rgba(255, 248, 237, 0.72);
+}
+
+body.dark-mode .hero-notes {
+    color: rgba(255, 248, 237, 0.74);
+}
+
+body.dark-mode .hero-stage-shell {
+    background:
+        linear-gradient(180deg, rgba(255, 250, 242, 0.12), rgba(255, 250, 242, 0.05)),
+        rgba(255, 250, 242, 0.06);
+    border-color: rgba(255, 255, 255, 0.14);
+    box-shadow: 0 28px 70px rgba(4, 9, 17, 0.32);
+}
+
+body.dark-mode .stage-label {
+    color: rgba(255, 248, 237, 0.64);
+}
+
+body.dark-mode .stage-status {
+    color: rgba(255, 248, 237, 0.82);
+}
+
+body.dark-mode .hero-stage-panel {
+    background: rgba(8, 13, 22, 0.34);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+body.dark-mode .hero-stage-panel p {
+    color: rgba(255, 248, 237, 0.68);
+}
+
+body.dark-mode .stage-index {
+    background: rgba(255, 250, 242, 0.08);
+    color: #fffaf2;
+}
+
+body.dark-mode .stage-panel-landing .stage-index {
+    background: rgba(76, 201, 240, 0.18);
+    color: var(--module-intro);
+}
+
+body.dark-mode .stage-panel-intermediate .stage-index {
+    background: rgba(247, 110, 167, 0.18);
+    color: var(--module-inter);
+}
+
+body.dark-mode .stage-panel-advanced .stage-index {
+    background: rgba(116, 227, 162, 0.18);
+    color: var(--module-adv);
+}
+
+body.dark-mode .mini-metric {
+    background: rgba(255, 250, 242, 0.06);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+body.dark-mode .mini-metric span {
+    color: rgba(255, 248, 237, 0.54);
+}
+
+/* ── Dark mode: Navbar initial state ── */
+
+body.dark-mode .navbar-inner {
+    background: rgba(16, 23, 34, 0.12);
+    border-color: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 20px 50px rgba(16, 23, 34, 0.08);
+}
+
+body.dark-mode .logo-copy {
+    color: #fff9ef;
+}
+
+body.dark-mode .nav-links a {
+    color: rgba(255, 249, 239, 0.82);
+}
+
+body.dark-mode .nav-links a:hover,
+body.dark-mode .nav-links a.active {
+    color: #ffffff;
+    background: rgba(255, 250, 242, 0.12);
+}
+
+body.dark-mode .nav-links .nav-link-highlight {
+    background: rgba(76, 201, 240, 0.18);
+    border-color: rgba(76, 201, 240, 0.32);
+    color: #fff;
+}
+
+body.dark-mode .nav-links .nav-link-highlight:hover,
+body.dark-mode .nav-links .nav-link-highlight.active {
+    background: rgba(76, 201, 240, 0.28);
+    border-color: rgba(76, 201, 240, 0.52);
+    color: #fff;
+}
+
+body.dark-mode .btn-secondary {
+    background: rgba(255, 250, 242, 0.52);
+    border-color: rgba(255, 255, 255, 0.4);
+    color: #fff9ef;
+    backdrop-filter: blur(16px);
+}
+
+body.dark-mode .btn-secondary:hover {
+    border-color: rgba(255, 255, 255, 0.68);
+    background: rgba(255, 250, 242, 0.68);
+}
+
+body.dark-mode .btn-nav {
+    background: rgba(255, 250, 242, 0.52);
+    border-color: rgba(255, 255, 255, 0.4);
+    color: #fff9ef;
+    backdrop-filter: blur(16px);
+}
+
+body.dark-mode .btn-nav:hover {
+    border-color: rgba(255, 255, 255, 0.68);
+    background: rgba(255, 250, 242, 0.68);
+}
+
+body.dark-mode .icon-button {
+    border-color: rgba(255, 255, 255, 0.28);
+    background: rgba(255, 250, 242, 0.08);
+    color: #fff7ea;
+}
+
+body.dark-mode .icon-button:hover {
+    background: rgba(255, 250, 242, 0.18);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+body.dark-mode .mobile-menu-btn {
+    border-color: rgba(255, 255, 255, 0.28);
+    background: rgba(255, 250, 242, 0.08);
+}
+
+body.dark-mode .mobile-menu-btn span {
+    background: #fff8ed;
+}
